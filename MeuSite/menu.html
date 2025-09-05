@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cardápio do Restaurante</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #010834;
+      color: #ffffff;
+      padding: 20px;
+    }
+    nav {
+      background-color: #06a0ca;
+      padding: 12px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 0;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav ul li a:hover {
+      color: #08caff;
+    }
+    header h1 {
+      text-align: center;
+      color: #06a0ca;
+      margin-bottom: 20px;
+    }
+    main {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    section {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+    section h2 {
+      color: #ffd54f;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #06a0ca;
+      padding-bottom: 5px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      display: flex;
+      justify-content: space-between;
+      margin: 8px 0;
+      padding: 8px;
+      background: rgba(255,255,255,0.03);
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+    li:hover {
+      background: rgba(8,202,255,0.2);
+    }
+    .preco {
+      color: #08caff;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍽️ Cardápio do Restaurante</h1>
+  </header>
+
+  
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="curriculo.html">Currículo</a></li>
+      <li><a href="funcao.html">Função</a>
+      <li><a href="calculadora.html">Calculadora</a></li>
+      <li><a href="universidades.html">Universidades</a></li>
+    </ul>
+  </nav>
+
+  
+  <main>
+    <section>
+      <h2>Pratos Principais</h2>
+      <ul>
+        <li>🍕 Pizza Margherita <span class="preco">R$ 30,00</span></li>
+        <li>🍔 Hambúrguer Artesanal <span class="preco">R$ 25,00</span></li>
+        <li>🥩 Picanha na Chapa <span class="preco">R$ 55,00</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Bebidas</h2>
+      <ul>
+        <li>🥤 Refrigerante <span class="preco">R$ 6,00</span></li>
+        <li>🍹 Suco Natural <span class="preco">R$ 8,00</span></li>
+        <li>🍺 Cerveja <span class="preco">R$ 10,00</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Sobremesas</h2>
+      <ul>
+        <li>🍨 Sorvete <span class="preco">R$ 12,00</span></li>
+        <li>🍮 Pudim <span class="preco">R$ 10,00</span></li>
+        <li>🍫 Brownie com Sorvete <span class="preco">R$ 15,00</span></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

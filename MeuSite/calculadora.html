@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #010834;
+      color: #ffffff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #06a0ca;
+      padding: 12px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 0;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav ul li a:hover {
+      color: #08caff;
+    }
+    header h1 {
+      color: #06a0ca;
+      margin-bottom: 20px;
+    }
+    main {
+      background: rgba(255,255,255,0.05);
+      padding: 20px;
+      border-radius: 12px;
+      display: inline-block;
+    }
+    input, select, button {
+      padding: 10px;
+      margin: 5px;
+      border-radius: 6px;
+      border: none;
+      font-size: 16px;
+    }
+    input {
+      width: 120px;
+    }
+    select {
+      width: 60px;
+    }
+    button {
+      background-color: #29b6f6;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background-color: #0288d1;
+    }
+    #resultado {
+      margin-top: 20px;
+      font-size: 20px;
+      font-weight: bold;
+      color: #ffd54f;
+    }
+  </style>
+  <script>
+    function calcular(event) {
+      event.preventDefault();
+      
+      let num1 = parseFloat(document.getElementById("num1").value);
+      let num2 = parseFloat(document.getElementById("num2").value);
+      let operador = document.getElementById("operador").value;
+      let resultado;
+
+      switch (operador) {
+        case "+":
+          resultado = num1 + num2;
+          break;
+        case "-":
+          resultado = num1 - num2;
+          break;
+        case "*":
+          resultado = num1 * num2;
+          break;
+        case "/":
+          resultado = num2 !== 0 ? num1 / num2 : "Erro: divisão por zero";
+          break;
+        case "√":
+          resultado = Math.sqrt(num1);
+          break;
+        case "frac":
+          resultado = num2 !== 0 ? `${num1}/${num2} = ${num1/num2}` : "Erro: divisão por zero";
+          break;
+        default:
+          resultado = "Operação inválida";
+      }
+
+      document.getElementById("resultado").innerText = "Resultado: " + resultado;
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Calculadora</h1>
+  </header>
+
+  <!-- Menu -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="curriculo.html">Currículo</a></li>
+      <li><a href="restaurante.html">Restaurante</a></li>
+      <li><a href="funcao.html">Função</a></li>
+      <li><a href="calculadora.html">Calculadora</a></li>
+      <li><a href="universidades.html">Universidades</a></li>
+    </ul>
+  </nav>
+
+  <!-- Conteúdo -->
+  <main>
+    <h2>Faça seu cálculo</h2>
+    <form onsubmit="calcular(event)">
+      <input type="number" id="num1" placeholder="Número 1" required>
+      <select id="operador">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+        <option value="√">√ (raiz quadrada)</option>
+        <option value="frac">fração</option>
+      </select>
+      <input type="number" id="num2" placeholder="Número 2">
+      <button type="submit">Calcular</button>
+    </form>
+
+    <!-- Onde aparece o resultado -->
+    <p id="resultado"></p>
+  </main>
+</body>
+</html>
